@@ -216,10 +216,6 @@ IoT_Cybersecurity_EDA/
 ## Author
 
 - **Name:** Madhumidhaa A P
-- **Student ID:** AF05308674
-- **Organization:** Anudip Foundation
-- **Course:** AIML
-- **Batch Code:** ANP-D7444
 
 ---
 
